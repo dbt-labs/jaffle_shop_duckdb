@@ -82,3 +82,13 @@ models:
         description: Amount of the order (AUD) paid for by gift card
         tests:
           - not_null
+
+  - name: customer_order_flags
+    description: One row per customer with a one-time-buyer flag. 
+
+    columns:
+      - name: customer_id
+        description: Primary key
+        tests: 
+          - unique
+          - not_null 
